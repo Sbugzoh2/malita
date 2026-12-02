@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" type="image/png" href="favicon.png" />
 <title>Malita — AI study tools &amp; live tutoring, and Siyahamba Group Taxi</title>
-<meta name="description" content="Malita is a South African study platform combining AI-powered self-study tools for Grade 12 Maths &amp; Physical Sciences with a live 1-on-1 tutoring marketplace covering every CAPS subject (Grade 10-12) and university/college modules — get matched with a vetted tutor, set your own price, and meet live over Google Meet." />
+<meta name="description" content="Malita (Pty) Ltd runs Malita Education and Siyahamba Group Taxi. Malita is a South African study platform combining AI-powered self-study tools for Grade 12 Maths &amp; Physical Sciences with a live 1-on-1 tutoring marketplace covering every CAPS subject (Grade 10-12) and university/college modules — get matched with a vetted tutor, set your own price, and meet live over Google Meet." />
 <style>
   /* Palette matches the Malita app exactly (mobile/src/theme.ts) - a dark
      indigo-to-violet gradient with a purple accent, rather than a
@@ -89,7 +89,7 @@
   .nav-links { display: flex; align-items: center; gap: 26px; }
   .nav-links a { color: var(--text-soft); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.15s ease; }
   .nav-links a:hover { color: var(--text); }
-  .nav-links a.btn-primary { color: var(--primary-dark); }
+  .nav-links a.btn-primary { color: #fff; }
   .nav-toggle {
     display: none;
     background: none;
@@ -136,6 +136,12 @@
   .btn-primary:hover { background: var(--primary-dark); box-shadow: 0 10px 30px rgba(139,92,246,0.5); }
   .btn-ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
   .btn-ghost:hover { background: var(--surface-strong); }
+  .hero-brands { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+  .hb { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px 18px 18px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .hb-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 0.95rem; }
+  .hb-name img { width: 26px; height: 26px; border-radius: 7px; }
+  .btn-taxi { background: #F2B705; color: #231A00; box-shadow: 0 8px 24px rgba(242,183,5,0.3); }
+  .btn-taxi:hover { background: #ffc61a; box-shadow: 0 10px 30px rgba(242,183,5,0.45); }
   .badge-soon {
     display: inline-block;
     margin-top: 22px;
@@ -378,18 +384,32 @@
 
 <div class="hero">
   <div class="wrap">
-    <h1>Study smarter on your own,<br><span class="grad">or get matched with a real tutor.</span></h1>
+    <h1>Learn smarter.<br><span class="grad">Travel together.</span></h1>
     <p class="lead">
-      Malita pairs AI-powered self-study tools for Grade 12 Maths &amp; Physical Sciences with a live
-      1-on-1 tutoring marketplace — any CAPS subject, Grade 10 to 12, plus university and college
-      modules. Set the price you're comfortable paying, get matched with a vetted tutor, and meet
-      live over Google Meet.
+      Malita (Pty) Ltd is a proudly South African company behind two brands.
+      <b>Malita Education</b> pairs AI-powered self-study for Grade 12 Maths &amp; Physical Sciences
+      with live 1-on-1 tutoring for every CAPS subject and university modules.
+      <b>Siyahamba Group Taxi</b> lets you hire a whole minibus taxi, Sprinter or bus for your
+      funeral, wedding, church trip, stokvel, school or work shuttle — with a checked driver and the
+      final price upfront.
     </p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="https://malita-maths.streamlit.app">Try it on the web →</a>
-      <a class="btn btn-ghost" href="find-a-tutor.html">Find a tutor</a>
+    <div class="hero-brands">
+      <div class="hb">
+        <span class="hb-name"><img src="favicon.png" alt="" /> Malita Education</span>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://malita-maths.streamlit.app">Try it on the web →</a>
+          <a class="btn btn-ghost" href="find-a-tutor.html">Find a tutor</a>
+        </div>
+      </div>
+      <div class="hb">
+        <span class="hb-name"><img src="siyahamba-icon.png" alt="" /> Siyahamba Group Taxi</span>
+        <div class="cta-row">
+          <a class="btn btn-taxi" href="https://sbugzoh2.github.io/Siyahamba-Group-Taxi-Hire/#passenger">Book a group trip →</a>
+          <a class="btn btn-ghost" href="siyahamba.html">Learn more</a>
+        </div>
+      </div>
     </div>
-    <div class="badge-soon">📱 Mobile apps — Malita (school) &amp; Malita Campus (university) — launching soon</div>
+    <div class="badge-soon">📱 Mobile apps launching soon — Malita (school), Malita Campus (university), Siyahamba and Siyahamba Driver</div>
   </div>
 </div>
 

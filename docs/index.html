@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" type="image/png" href="favicon.png" />
-<title>Malita — AI study tools &amp; live tutoring, Grade 10 to university</title>
+<title>Malita — AI study tools &amp; live tutoring, and Siyahamba Group Taxi</title>
 <meta name="description" content="Malita is a South African study platform combining AI-powered self-study tools for Grade 12 Maths &amp; Physical Sciences with a live 1-on-1 tutoring marketplace covering every CAPS subject (Grade 10-12) and university/college modules — get matched with a vetted tutor, set your own price, and meet live over Google Meet." />
 <style>
   /* Palette matches the Malita app exactly (mobile/src/theme.ts) - a dark
@@ -221,6 +221,19 @@
 
   .section-cta { text-align: center; margin: 32px 0 0; }
 
+  /* ---- Our brands ---- */
+  .brands { padding-top: 0; }
+  .brand-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .brand-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 28px; transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease; }
+  .brand-card:hover { transform: translateY(-5px); background: var(--surface-strong); border-color: rgba(139,92,246,0.55); }
+  .brand-card.taxi:hover { border-color: rgba(242,183,5,0.6); }
+  .brand-card .brand-head { display: flex; align-items: center; gap: 12px; }
+  .brand-card img { width: 44px; height: 44px; border-radius: 12px; }
+  .brand-card h3 { margin: 0; font-size: 1.2rem; }
+  .brand-card p { margin: 0; color: var(--text-soft); font-size: 0.95rem; }
+  .brand-card .go { margin-top: auto; font-weight: 700; color: #c4b5fd; }
+  .brand-card.taxi .go { color: #F2B705; }
+
   .founder-wrap {
     display: flex;
     align-items: center;
@@ -356,6 +369,7 @@
       <a href="#features">Self-Study</a>
       <a href="#tutoring">Tutoring</a>
       <a href="apply-to-tutor.html">Tutor With Us</a>
+      <a href="siyahamba.html">Siyahamba Group Taxi</a>
       <a href="find-a-tutor.html" class="btn btn-primary" style="padding:9px 20px;">Find a Tutor</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
@@ -378,6 +392,25 @@
     <div class="badge-soon">📱 Mobile apps — Malita (school) &amp; Malita Campus (university) — launching soon</div>
   </div>
 </div>
+
+<section class="brands" id="brands">
+  <div class="wrap">
+    <h2 class="reveal">One company, two brands</h2>
+    <p class="section-sub reveal">Malita (Pty) Ltd builds South African platforms that make everyday things easier: learning, and getting your group where it needs to go.</p>
+    <div class="brand-grid reveal">
+      <a class="brand-card" href="#features">
+        <div class="brand-head"><img src="favicon.png" alt="" /><h3>Malita Education</h3></div>
+        <p>AI-powered self-study for Grade 12 Maths &amp; Physical Sciences, and live 1-on-1 tutoring for every CAPS subject and university modules.</p>
+        <span class="go">Study with Malita ↓</span>
+      </a>
+      <a class="brand-card taxi" href="siyahamba.html">
+        <div class="brand-head"><img src="siyahamba-icon.png" alt="" /><h3>Siyahamba Group Taxi</h3></div>
+        <p>Hire a whole minibus taxi, Sprinter or bus for your group: funerals, weddings, church trips, stokvels, schools and work shuttles. Book now or schedule ahead.</p>
+        <span class="go">Book a group trip →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <section id="features">
   <div class="wrap">
@@ -479,7 +512,8 @@
   <div class="wrap">
     <h2 class="reveal">Built for South African learners and students</h2>
     <p class="reveal">
-      Malita is developed by Malita (Pty) Ltd, a South African company. Self-study AI tools follow
+      Malita is developed by Malita (Pty) Ltd, a South African company that also runs
+      <a href="siyahamba.html">Siyahamba Group Taxi</a>, a group taxi hire service. Self-study AI tools follow
       the CAPS curriculum's exact conventions for Grade 12 Maths and Physical Sciences — degrees,
       not radians; South African terminology; real past exam questions. The live tutoring
       marketplace goes further, covering every CAPS subject from Grade 10-12 as well as
@@ -508,7 +542,8 @@
           over 8 years of experience in data analytics, machine learning and AI — across academia, government
           and industry. He built Malita to put that same data-driven approach to work closing the tutoring gap
           for South African learners and students, pairing AI-powered study tools with a fair, accessible
-          live tutoring marketplace.
+          live tutoring marketplace. He then brought the same thinking to group transport with Siyahamba Group Taxi,
+          making it safe and simple for families, churches and communities to hire a vetted taxi for their group.
         </p>
         <a href="https://www.linkedin.com/in/sibusiso-gumede-3b8319116/" class="founder-linkedin">View LinkedIn profile →</a>
       </div>
@@ -552,10 +587,11 @@
       <a href="delete-account.html">Delete My Account</a>
       <a href="find-a-tutor.html">Find a Tutor</a>
       <a href="apply-to-tutor.html">Apply to Tutor</a>
+      <a href="siyahamba.html">Siyahamba Group Taxi</a>
       <a href="#contact">Contact</a>
       <a href="https://www.facebook.com/share/1EGgDzJ5va/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
     </div>
-    <div>Malita (Pty) Ltd · Reg. No. 2026/660069/07 · © 2026</div>
+    <div>Malita (Pty) Ltd · Reg. No. 2026/660069/07 · © 2026<br>Brands: Malita Education · Siyahamba Group Taxi</div>
   </div>
 </footer>
 
